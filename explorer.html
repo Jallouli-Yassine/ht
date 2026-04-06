@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore - Hidden Tunisia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Hidden Tunisia</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explorer.html">Explore</a></li>
+                <li><a href="add.html">Add Place</a></li>
+                <li><a href="favoris.html">Favorites</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Explore Hidden Gems</h2>
+        
+        <!-- Filters section -->
+        <section style="margin-bottom: 20px; padding: 15px; background: white; border: 2px solid #EAE6DF; border-radius: 15px;">
+            <form action="#" method="get" style="border: none; padding: 0;">
+                <h3 style="margin-bottom: 10px; color: var(--text-color);">Filters:</h3>
+                
+                <div style="display: flex; gap: 15px; align-items: center;">
+                    <div>
+                        <label for="region">Region:</label>
+                        <select id="region" name="region" style="padding: 5px;">
+                            <option value="all">All Regions</option>
+                            <option value="north">North</option>
+                            <option value="center">Center</option>
+                            <option value="south">South</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label for="type">Type:</label>
+                        <select id="type" name="type" style="padding: 5px;">
+                            <option value="all">All Types</option>
+                            <option value="nature">Nature</option>
+                            <option value="history">History</option>
+                            <option value="beach">Beach</option>
+                        </select>
+                    </div>
+                    
+                    <button type="button" class="btn" style="padding: 5px 15px;">Apply Filters</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- 3 Cards -->
+        <section class="cards-container">
+            <!-- Card 1 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1616035251642-1a7f0580951a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Ain Draham Forest">
+                <h3>Ain Draham Forest</h3>
+                <p>Beautiful green forest in the north of Tunisia, perfect for camping.</p>
+                <a href="detail.html" class="btn">View Details</a>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1594801124694-817ab3292440?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Chenini Village">
+                <h3>Chenini Village</h3>
+                <p>An ancient ruined Berber village located in Tataouine district.</p>
+                <a href="detail.html" class="btn">View Details</a>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1579207038148-73bbeeccdb79?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Kerkennah Islands">
+                <h3>Kerkennah Islands</h3>
+                <p>A group of peaceful islands offering quiet beaches and tradition.</p>
+                <a href="detail.html" class="btn">View Details</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hidden Tunisia. Academic Project.</p>
+    </footer>
+
+</body>
+</html>

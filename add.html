@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Place - Hidden Tunisia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Hidden Tunisia</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explorer.html">Explore</a></li>
+                <li><a href="add.html">Add Place</a></li>
+                <li><a href="favoris.html">Favorites</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Add a New Hidden Gem</h2>
+        <p>Help us discover more amazing places by adding them below.</p>
+        
+        <!-- Add Place Form -->
+        <form action="#" method="post" enctype="multipart/form-data">
+            
+            <div class="form-group">
+                <label for="place-name">Place Name:</label>
+                <input type="text" id="place-name" name="place_name" required placeholder="Enter the name of the place">
+            </div>
+
+            <div class="form-group">
+                <label for="description">Description:</label>
+                <textarea id="description" name="description" rows="4" required placeholder="Describe this place..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="place-region">Region (Select):</label>
+                <select id="place-region" name="region">
+                    <option value="north">North</option>
+                    <option value="center">Center</option>
+                    <option value="south">South</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Type (Radio Buttons):</label><br>
+                <input type="radio" id="type-nature" name="place_type" value="nature" checked>
+                <label for="type-nature" style="display:inline; font-weight:normal;">Nature</label><br>
+                
+                <input type="radio" id="type-history" name="place_type" value="history">
+                <label for="type-history" style="display:inline; font-weight:normal;">History</label><br>
+                
+                <input type="radio" id="type-beach" name="place_type" value="beach">
+                <label for="type-beach" style="display:inline; font-weight:normal;">Beach</label>
+            </div>
+
+            <div class="form-group">
+                <label for="place-image">Image Upload:</label>
+                <input type="file" id="place-image" name="image" accept="image/*">
+            </div>
+
+            <div class="form-group">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms" style="display:inline; font-weight:normal;"> I confirm this is a real place in Tunisia.</label>
+            </div>
+
+            <button type="submit" class="btn">Submit Place</button>
+            <button type="reset" class="btn" style="background-color: #ccc; color: #333;">Reset Form</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hidden Tunisia. Academic Project.</p>
+    </footer>
+
+</body>
+</html>
